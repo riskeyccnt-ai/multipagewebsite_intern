@@ -75,7 +75,7 @@ if (contactForm) {
             return;
         }
 
-        formMessage.style.color = "green";
+        formMessage.style.color = "blue";
         formMessage.textContent =
             "Message sent successfully! We will contact you soon.";
 
