@@ -1,3 +1,21 @@
+# Task 7 — NextGen Digital
+
+Internship project submission by **Manan Khunt (24CE057)**.
+
+## Current version
+
+Added particle-network and section-reveal animations, reduced-motion support, responsive layout corrections, keyboard navigation feedback, and accessible contact validation. The contact form is a static demonstration and does not send messages.
+
+## Attribution
+
+Based on the [original reference implementation by Poojan / PoojanDave09](https://github.com/PoojanDave09/synent-task7-multipagewebsite-poojan). Original commit history and credit are preserved. This version extends the reference implementation with coding assistance.
+
+## Run locally
+
+Clone this repository, then run `python -m http.server 8000` in its folder and open `http://localhost:8000`. No build step is required.
+
+---
+
 # NextGen Digital
 
 A modern, responsive multi-page business website developed for a fictional IT company, **NextGen Digital**. The project demonstrates front-end development skills using HTML, CSS, and Vanilla JavaScript while following modern UI/UX and responsive design principles.
@@ -93,13 +111,13 @@ NextGen-Digital/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/PoojanDave09/NextGen-Digital.git
+git clone https://github.com/riskeyccnt-ai/multipagewebsite_intern.git
 ```
 
 ### Navigate to Project Directory
 
 ```bash
-cd NextGen-Digital
+cd multipagewebsite_intern
 ```
 
 ### Run the Project
@@ -131,7 +149,6 @@ No external packages, frameworks, or dependencies are required.
 * Portfolio Showcase
 * Live Chat Support
 * Newsletter Subscription
-* Advanced Animations
 * Multi-Language Support
 
 ---
